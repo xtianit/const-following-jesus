@@ -16,11 +16,17 @@ export interface QuizQuestion {
     why: string;
 }
 
+export interface SubPoint {
+    title: string;
+    content: string;
+    refs: string[];
+}
+
 export interface LessonPoint {
     title: string;
     content: string;
     refs: string[];
-    subPoints: string[];
+    subPoints: SubPoint[];
 }
 
 export interface LessonContent {

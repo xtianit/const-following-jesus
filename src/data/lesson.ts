@@ -1,179 +1,168 @@
 import type { LessonContent, QuizQuestion } from "../appTypes";
 
 export const lesson: LessonContent = {
-    lessonDate: "December 27, 2026",
-    lessonTitle: "Change Initiated by His Coming",
+    lessonDate: "January 3, 2027",
+    lessonTitle: "The Cost of Following Jesus Christ",
 
     memoryVerse:
-        "For God sent not His Son into the world to condemn the world; but that the world through Him might be saved. – John 3:17",
-    memoryVerseRef: "John 3:17",
+        "Love not the world, neither the things that are in the world. If any man love the world, the love of the Father is not in him. – 1 John 2:15",
+    memoryVerseRef: "1 John 2:15",
 
-    introScriptures: ["Luke 2:3-7", "John 3:17"],
-    lessonIntroScriptures: ["Luke 2:3-7"],
+    introScriptures: ["1 Timothy 4:8"],
+    lessonIntroScriptures: [],
 
     introduction:
-        "Christmas is a commemoration of the birth of our Lord and Saviour, Jesus Christ. It is true in every sense that without Christ, there would be no Christmas. Many people celebrate Christmas without knowing or appropriating the purpose with the season. His coming changed the order of things in and for humanity. Is the season changing you toward God? If not, then your celebration lacks its true meaning.",
+        "On planet Earth every affair has its price and that does not exclude following Jesus Christ. Most people can afford to pay the price for education, business, wealth and riches, etc., but not for following Christ which attracts far-reaching benefits than anything else – see 1 Tim 4:8. If you can afford the cost of following Jesus, then heaven and earth and all they can offer would be at your disposal.",
 
-    aims: "To reveal the transformational intent of His coming.",
+    aims: "To encourage a better relationship with Jesus through the revelation of the truth.",
     objectives:
-        "That believers may have a true celebration of the Changer and experience personal transformation.",
+        "To bring people to enjoy the benefits that God offers through uncompromising fellowship.",
 
     lessonIntro:
-        "Joseph and Mary were required to travel to their ancestral hometown for a census, and there Mary gave birth to our Lord and Saviour, Jesus Christ. Though they were denied standard accommodation, this humble occasion orchestrated a divine announcement and great excitement. It also initiated a positive change in both people and places. Let us examine how the season we celebrate affected people in the past and how it can transform your life today.",
+        "Jesus foresaw what would happen to the generations as they embrace the gospel. The beings and situations that would arise to discourage people from following Him without reservation. The fear of the unknown, of what would happen should they uncompromise Christ, the fear of men and demons that could make many supposed Jesus believers to compromise their faith. All these He has spoken to reveal the seriousness and the consequences of what you may choose.",
 
     lessonPoints: [
         {
-            title: "RETURN TO THE ROOT: VS 4",
+            title: "No World Peace Yet",
             content:
-                "Christ did not come until Joseph and Mary returned to Bethlehem which is their root as the scriptures had said - Micah 5: 2. His coming changed their location. Where are you today as we celebrates Christmas; in Christ or in the World? Jesus Christ is the root in God and your coming to him will produce a change in you as required in this season. John 14: 6. Return not only yourself but also your family and sundry.",
-            refs: ["Luke 2:4", "Micah 5:2", "John 14:6"],
+                "Jesus’ first coming is not to give the world peace but His followers (John 16:33). The only place you can have peace is in Christ and that is when you follow Him fully. Peace only exists on the agreement of two or more parties. Since the world has its established ideas, it can’t entertain the life of Christ; there is bound to be fracas.",
+            refs: ["John 16:33"],
             subPoints: [],
         },
         {
-            title: "CHANGE OF STATUS: VS 5",
+            title: "A Reason to Be At Variance",
             content:
-                "Joseph and Mary were single individuals but for Christmas to come, their statuses were changed to double. Have you noticed any positive change in you for the sake of this season because the coming of Christ changes things? Turn from what you been toward God.",
-            refs: ["Luke 2:5"],
+                "The lifestyle that Jesus left for His followers is unbearable for the world-addicted inhabitants. The worldly see the act of following Jesus as a waste of time and effort. It sees stealing as business and smartness, drunkenness as enjoyment, fornication and idol worship as self-help. There is bound to be opposition from the worldly because he feels you are turning things upside-down.",
+            refs: ["Acts 17:6"],
             subPoints: [],
         },
         {
-            title: "EXPECTATION: VS 5",
+            title: "Uncompromising Love for Jesus",
             content:
-                "These people expected Jesus, the Will of God. Amidst your expectations in this season, the only thing that will please God is your expectation of His Will. As you expect His Will all other of your expectations will come through.",
-            refs: ["Luke 2:5"],
+                "Your love for Jesus must be more than anybody or anything regardless of what is involved. You are not worthy of Jesus or His blessings except He is your priority.",
+            refs: [],
             subPoints: [],
         },
         {
-            title: "TIME FOR MANIFESTATION: VS 6 - 7",
+            title: "Take Up Your Cross And Follow",
             content:
-                "At that time Christ was born and manifested. It is your responsibility to reveal Him to men in this season and beyond.",
-            refs: ["Luke 2:6-7"],
-            subPoints: [],
-        },
-        {
-            title: "MANGER OR ROOM: VS 7",
-            content:
-                "The choice of where to place Christ is entirely yours especially now as we reflect his first coming. The people had no room for him and so he was left in a manger. Are you also leaving Him in a manger or you've made Him a room? The Room you make for him will change you for better - Matt 11:28. Don't keep Jesus on hold but receive him as we reflect his birth in celebration.",
-            refs: ["Luke 2:7", "Matthew 11:28"],
+                "The cross is an instrument of suffering and death. It denotes situations you have to undergo because you choose Jesus. If there is one confronting you, don’t deny Jesus. Keep following His footsteps as He didn’t abandon the cross and sought His own pleasure but followed God.",
+            refs: [],
             subPoints: [],
         },
     ],
 
     conclusion:
-        "His coming has changed a lot of people and places and you are next in his desire. Remember that He is the reason for the season; therefore fulfill the purpose.",
-    conclusionScriptures: ["John 3:17", "Matthew 11:28"],
+        "Every opposition, persecution and situation has come to make you strong – 1 Peter 1:7; 4:12–13. Great benefits await your careful walk and obedience to follow Jesus Christ as demanded, both here on earth and in heaven – Gen 22:12, 15–17; Matt 29:28–29. Press toward the mark, pay the price – Phil 3:14.",
+    conclusionScriptures: [
+        "1 Peter 1:7",
+        "1 Peter 4:12-13",
+        "Genesis 22:12",
+        "Genesis 22:15-17",
+        "Matthew 19:28-29",
+        "Philippians 3:14",
+    ],
 
     application:
-        "Reflect on whether Christmas is drawing you closer to God. Return to Christ as your root along with your family, align your expectations with God's will, intentionally reveal Him to others, and make full room for Him in your heart rather than keeping Him on hold.",
+        "Choose uncompromising devotion to Jesus over the approval and values of the world. Make Him your highest priority, remain faithful when you face opposition or misunderstanding, and take up your cross daily trusting that God uses every trial to strengthen you and reward your obedience.",
 
     prayerPoints: [
-        "Lord, draw me and my family back to You as our true root. Let this season produce genuine spiritual transformation in our lives.",
-        "Father, turn my heart away from my past and toward You. Let the coming of Christ bring a positive change of status in every area of my life.",
-        "Holy Spirit, align my expectations with the Will of God. Help me to desire Your purpose above everything else in this season.",
-        "Lord Jesus, I make full room for You in my heart. I refuse to keep You on hold—empower me to reveal You to others in this season and beyond.",
+        "Lord, help me to follow You wholeheartedly and pay the price of discipleship.",
+        "Father, strengthen me to remain uncompromising in my love for Jesus.",
+        "Holy Spirit, guide me in taking up my cross daily and following Christ.",
+        "Lord, help me to stay steadfast amidst opposition and trials.",
+        "Father, grant me the peace that comes only from being fully in Christ.",
     ],
 };
 
-// NOTE: the correct answer is always written first here. The app shuffles the
-// options every time the quiz starts, so learners can't just tap the first one.
+
+
 export const quizQuestions: QuizQuestion[] = [
     {
-        q: "According to the memory verse (John 3:17), why did God send His Son into the world?",
+        q: "According to the memory verse (1 John 2:15), what is not in the person who loves the world?",
         a: [
-            "That the world through Him might be saved",
-            "To condemn the world for its sins",
-            "To establish an earthly political kingdom",
-            "To abolish the census in Judea",
+            "Peace with their neighbors",
+            "Understanding of the scriptures",
+            "The love of the Father",
+            "Courage to face trials",
+        ],
+        correct: 2,
+        why: "1 John 2:15 states: 'If any man love the world, the love of the Father is not in him.'",
+    },
+    {
+        q: "Which scripture is cited in the introduction to show that following Christ brings far-reaching benefits?",
+        a: ["John 16:33", "1 Timothy 4:8", "Acts 17:6", "Philippians 3:14"],
+        correct: 1,
+        why: "1 Timothy 4:8 is cited to highlight that following Christ attracts far-reaching benefits compared to anything else.",
+    },
+    {
+        q: "According to point 1 ('No World Peace Yet'), where is the only place you can have true peace?",
+        a: [
+            "By agreeing with the world's established ideas",
+            "By avoiding all opposition from people",
+            "Through wealth and education",
+            "In Christ, when you follow Him fully",
+        ],
+        correct: 3,
+        why: "Jesus' first coming gives peace to His followers, not the world (John 16:33). True peace is found only in Christ.",
+    },
+    {
+        q: "Why does the lesson say believers are bound to face opposition from the worldly (Acts 17:6)?",
+        a: [
+            "Believers are required to start arguments with everyone",
+            "The worldly feel believers are turning things upside-down by living Christ's lifestyle",
+            "The world rewards godly living with praise",
+            "Christians refuse to work or study",
+        ],
+        correct: 1,
+        why: "Because the world values what opposes Christ's lifestyle, following Jesus creates variance and opposition.",
+    },
+    {
+        q: "What must be true of your love for Jesus according to point 3?",
+        a: [
+            "It must be more than anybody or anything else",
+            "It should only be shown when life is comfortable",
+            "It should match the love you have for worldly things",
+            "It is optional as long as you avoid open conflict",
         ],
         correct: 0,
-        why: "John 3:17 states that God sent not His Son into the world to condemn the world, but that the world through Him might be saved.",
+        why: "You are not worthy of Jesus or His blessings unless He is your highest priority.",
     },
     {
-        q: "Which scripture is the main text for this lesson?",
-        a: ["Luke 2:3-7", "Matthew 1:18-25", "John 1:1-5", "Isaiah 9:6-7"],
-        correct: 0,
-        why: "The lesson focuses on Luke 2:3–7, detailing Joseph and Mary's journey to Bethlehem and the birth of Jesus.",
-    },
-    {
-        q: "Why did Joseph and Mary travel to Bethlehem?",
+        q: "In point 4, what does 'the cross' represent for a follower of Jesus?",
         a: [
-            "They were required to go to their ancestral hometown for a census",
-            "They were fleeing a famine in Nazareth",
-            "They went to attend the Feast of Tabernacles",
-            "They were visiting relatives for a wedding",
+            "A temporary setback that means you should turn back",
+            "A symbol of earthly comfort and popularity",
+            "Situations of suffering and denial you undergo because you choose Jesus",
+            "Avoiding hardship to seek personal pleasure",
         ],
-        correct: 0,
-        why: "Joseph and Mary returned to Bethlehem, their ancestral root, as required for the census and in fulfillment of Micah 5:2.",
+        correct: 2,
+        why: "The cross is an instrument of suffering and death—representing what we endure for choosing Jesus without denying Him.",
     },
     {
-        q: "Which Old Testament prophecy foretold Bethlehem as the birthplace of Christ?",
-        a: ["Micah 5:2", "Psalm 23:1", "Malachi 4:5", "Ezekiel 37:1"],
-        correct: 0,
-        why: "Micah 5:2 foretold that Christ would come forth from Bethlehem.",
-    },
-    {
-        q: "In point 1 ('Return to the Root'), who is described as our root in God?",
-        a: ["Jesus Christ", "Joseph", "Moses", "John the Baptist"],
-        correct: 0,
-        why: "Jesus Christ is our root in God (John 14:6), and coming to Him produces the change we need.",
-    },
-    {
-        q: "According to the lesson, what is the only expectation that truly pleases God this season?",
+        q: "According to the conclusion (1 Peter 1:7; 4:12-13), what is the purpose of opposition, persecution, and difficult situations?",
         a: [
-            "Expecting His Will",
-            "Expecting material wealth",
-            "Expecting praise from people",
-            "Expecting festive entertainment",
+            "To discourage you from following Christ",
+            "To prove that God has abandoned you",
+            "To force you to compromise your faith",
+            "To make you strong",
         ],
-        correct: 0,
-        why: "Amidst all our expectations, seeking and expecting God's Will pleases Him and brings our other expectations to pass.",
+        correct: 3,
+        why: "Every opposition, persecution, and situation has come to make you strong as you press toward the mark.",
     },
     {
-        q: "What responsibility do believers have in 'Time for Manifestation' (Luke 2:6–7)?",
-        a: [
-            "To reveal Christ to others in this season and beyond",
-            "To keep their faith private during the holidays",
-            "To focus solely on family traditions",
-            "To wait until next year to share the Gospel",
-        ],
-        correct: 0,
-        why: "Just as Christ was born and manifested to the world at the appointed time, it is our responsibility to reveal Him to others.",
-    },
-    {
-        q: "Why was Jesus laid in a manger when He was born?",
-        a: [
-            "The people had no room for Him",
-            "Joseph preferred the barn to an inn",
-            "The innkeepers were away for the census",
-            "Mary requested a manger",
-        ],
-        correct: 0,
-        why: "Because there was no room for Him, Jesus was placed in a manger—challenging believers today to make room for Him in their hearts.",
-    },
-    {
-        q: "Which scripture is cited in point 5 to show that making room for Jesus changes us for the better?",
-        a: ["Matthew 11:28", "Romans 8:28", "Philippians 4:13", "Genesis 1:1"],
-        correct: 0,
-        why: "Matthew 11:28 is referenced to emphasize receiving Christ fully and finding transformation in Him.",
-    },
-    {
-        q: "What is the central conclusion of the lesson?",
-        a: [
-            "He is the reason for the season—therefore, fulfill His purpose",
-            "Christmas is mainly about holiday rest and travel",
-            "Only historical figures were changed by His coming",
-            "Celebration matters more than personal transformation",
-        ],
-        correct: 0,
-        why: "His coming has changed countless people and places, and you are next in His desire—so remember He is the reason for the season and fulfill His purpose.",
+        q: "Which scripture in the conclusion encourages believers to 'press toward the mark' and pay the price?",
+        a: ["1 John 2:15", "Philippians 3:14", "John 16:33", "Genesis 22:12"],
+        correct: 1,
+        why: "Philippians 3:14 is cited at the end of the conclusion: 'Press toward the mark, pay the price.'",
     },
 ];
 
 export const quickQuestions = [
-    "Why is Christ called our root in God?",
-    "What does 'Manger or Room' mean for believers today?",
-    "How should our expectations align with God's Will?",
-    "What is the true purpose of celebrating Christmas?",
+    "Why is there no world peace yet for followers of Christ?",
+    "What does it mean to take up your cross and follow Jesus?",
+    "Why does the lesson say believers will be at variance with the world?",
+    "What benefits await those who pay the price to follow Christ?",
 ];
 
 interface Topic {
@@ -183,49 +172,44 @@ interface Topic {
 
 const TOPICS: Topic[] = [
     {
-        keys: ["root", "bethlehem", "micah 5:2", "john 14:6", "return", "location", "luke 2:4"],
+        keys: ["peace", "john 16:33", "world peace", "fracas", "agreement"],
         answer:
-            "Christ did not come until Joseph and Mary returned to Bethlehem, their ancestral root (Micah 5:2). Spiritually, Jesus Christ is our root in God (John 14:6), and returning to Him with our families produces lasting change.",
+            "Jesus' first coming is not to give the world peace, but His followers (John 16:33). Because the world has established ideas that reject the life of Christ, true peace is only found in Him when we follow Him fully.",
     },
     {
-        keys: ["status", "single", "together", "past", "luke 2:5"],
+        keys: ["variance", "opposition", "acts 17:6", "upside-down", "lifestyle", "worldly"],
         answer:
-            "Joseph and Mary moved from single individuals to coming together as Christ's coming drew near. In the same way, the coming of Christ changes things and calls us to turn away from our past and toward God.",
+            "Christ's lifestyle clashes with worldly values—where sin is often treated as enjoyment or smartness. Following Jesus puts us at variance with the world, leading to opposition because it turns things upside-down (Acts 17:6).",
     },
     {
-        keys: ["expectation", "expect", "will", "pleases"],
+        keys: ["love", "priority", "uncompromising", "worthy", "1 john 2:15", "memory"],
         answer:
-            "The people expected Jesus—the Will of God. Amidst all our expectations this season, expecting God's Will is what truly pleases Him, and as we seek it, our other expectations come to pass.",
+            "1 John 2:15 warns against loving the world. Your love for Jesus must be greater than anybody or anything else; He must be your highest priority to be worthy of Him and His blessings.",
     },
     {
-        keys: ["manifestation", "reveal", "responsibility", "luke 2:6"],
+        keys: ["cross", "suffering", "death", "deny", "footsteps"],
         answer:
-            "At the appointed time, Christ was born and manifested to the world (Luke 2:6–7). It is now every believer's responsibility to reveal Him to others in this season and beyond.",
+            "The cross is an instrument of suffering and death, representing situations you endure because you choose Jesus. Just as Christ didn't abandon the cross for His own pleasure, we shouldn't deny Him when trials come.",
     },
     {
-        keys: ["manger", "room", "heart", "hold", "matthew 11:28", "luke 2:7"],
+        keys: ["cost", "price", "benefits", "1 timothy 4:8", "conclusion", "philippians 3:14", "persecution"],
         answer:
-            "Because there was no room for Him, Jesus was laid in a manger (Luke 2:7). The lesson challenges us not to keep Jesus on hold, but to make full room for Him in our hearts so He can change us for the better (Matthew 11:28).",
-    },
-    {
-        keys: ["memory", "john 3:17", "purpose", "christmas", "season", "conclusion"],
-        answer:
-            "God sent His Son not to condemn the world, but to save it (John 3:17). Celebrating Christmas without appropriating the purpose with the season misses its true meaning—let Him change you and fulfill His purpose.",
+            "Every affair on earth has a price, and following Christ attracts far-reaching benefits (1 Timothy 4:8). Every trial comes to make you strong (1 Peter 1:7; 4:12–13), and great rewards await obedience—so press toward the mark (Philippians 3:14).",
     },
     {
         keys: ["pray", "prayer"],
         answer:
-            "Check the Prayer tab for four prayer points focused on returning to Christ as our root, experiencing a positive change of status, aligning expectations with God's Will, and making full room for Him.",
+            "Check the Prayer tab for five prayer points asking God for wholehearted discipleship, uncompromising love, strength to carry your cross, steadfastness in trials, and peace in Christ.",
     },
     {
         keys: ["hello", "hi ", "blessing", "good morning", "good evening"],
         answer:
-            "Blessings! Ask me about returning to the root, expectations, manifestation, or making room for Christ this season.",
+            "Blessings! Ask me about the cost of discipleship, true peace in John 16:33, taking up your cross, or overcoming opposition.",
     },
 ];
 
 const FALLBACK =
-    "In Change Initiated by His Coming, we learn that Christmas is about personal transformation—returning to Christ as our root, aligning our expectations with God's Will, revealing Him to others, and making full room for Him. Try asking about 'Manger or Room', Bethlehem, or John 3:17.";
+    "In The Cost of Following Jesus Christ, we learn that true discipleship requires uncompromising love, carrying our cross, and standing firm amid worldly opposition. Try asking about John 16:33, Acts 17:6, or 1 John 2:15.";
 
 /** Rule-based answer: the topic with the most keyword hits wins. */
 export function tutorReply(question: string): string {

@@ -1136,9 +1136,9 @@ const SundaySchoolApp = () => {
                                     />
 
                                     <div>
-                                        <h2 className="mb-3 text-sm font-bold uppercase tracking-wider text-blue-400">Text: Luke 2:3–7</h2>
+                                        <h2 className="mb-3 text-sm font-bold uppercase tracking-wider text-blue-400">Matthew 10:34-39</h2>
                                         <div className="flex flex-wrap gap-2">
-                                            {["Luke 2:3-7"].map((r) => (
+                                            {["Matthew 10:34-39"].map((r) => (
                                                 <VerseChip key={r} reference={r} read={stats.verses.includes(r)} onOpen={openVerse} />
                                             ))}
                                         </div>
@@ -1282,20 +1282,7 @@ const SundaySchoolApp = () => {
                 const open = openPoints.includes(idx);
                 const done = stats.points.includes(idx);
 
-                const getRefsForSubPoint = (subText: string): string[] => {
-                    const normalized = subText.toLowerCase();
-                    return p.refs.filter((ref) => {
-                        const rLower = ref.toLowerCase();
-                        if (normalized.includes(rLower)) return true;
-                        const shortRef = rLower
-                            .replace("jeremiah", "jer.")
-                            .replace("proverbs", "prov.")
-                            .replace("1 corinthians", "1 cor.")
-                            .replace("deuteronomy", "deut.")
-                            .replace("matthew", "matt");
-                        return normalized.includes(shortRef);
-                    });
-                };
+               
 
                 return (
                     <div key={idx} className={`overflow-hidden rounded-2xl border transition ${done ? "border-emerald-500/40" : darkMode ? "border-slate-800" : "border-slate-200"} ${subtle}`}>
@@ -1324,36 +1311,40 @@ const SundaySchoolApp = () => {
     </div>
 )}
 
-                {p.subPoints && p.subPoints.length > 0 && (
-                    <ul className="mb-4 space-y-3.5 pl-1">
-                        {p.subPoints.map((sub, sIdx) => {
-                            const colonIdx = sub.indexOf(":");
-                            const lead = colonIdx !== -1 ? sub.slice(0, colonIdx + 1) : "";
-                            const body = colonIdx !== -1 ? sub.slice(colonIdx + 1) : sub;
-                            const pointRefs = getRefsForSubPoint(sub);
+              
 
-                            return (
-                                <li key={sIdx} className="space-y-2 leading-relaxed opacity-95">
-                                    <div>
-                                        {lead && (
-                                            <strong className={`font-bold ${darkMode ? "text-blue-300" : "text-blue-700"}`}>
-                                                {lead}
-                                            </strong>
-                                        )}
-                                        {body}
-                                    </div>
-                                    {pointRefs.length > 0 && (
-                                        <div className="flex flex-wrap gap-2 pt-0.5">
-                                            {pointRefs.map((r) => (
-                                                <VerseChip key={r} reference={r} read={stats.verses.includes(r)} onOpen={openVerse} />
-                                            ))}
-                                        </div>
-                                    )}
-                                </li>
-                            );
-                        })}
-                    </ul>
-                )}
+{p.subPoints && p.subPoints.length > 0 && (
+    <ul className="mb-4 space-y-3.5 pl-1">
+        {p.subPoints.map((sub, sIdx) => {
+            const lead = sub.title ? `${sub.title}:` : "";
+            const body = sub.content;
+            const pointRefs = sub.refs ?? [];
+
+            return (
+                <li key={sIdx} className="space-y-2 leading-relaxed opacity-95">
+                    <div>
+                        {lead && (
+                            <strong className={`font-bold ${darkMode ? "text-blue-300" : "text-blue-700"}`}>
+                                {lead}{" "}
+                            </strong>
+                        )}
+                        {body}
+                    </div>
+                    {pointRefs.length > 0 && (
+                        <div className="flex flex-wrap gap-2 pt-0.5">
+                            {pointRefs.map((r) => (
+                                <VerseChip key={r} reference={r} read={stats.verses.includes(r)} onOpen={openVerse} />
+                            ))}
+                        </div>
+                    )}
+                </li>
+            );
+        })}
+    </ul>
+)}
+
+
+
                                 <div className="flex justify-end">
                                     <button
                                         type="button"
@@ -1392,50 +1383,63 @@ const SundaySchoolApp = () => {
 
 
                             {/* CONCLUSION */}
-                            {activeTab === "conclusion" && (
-                                <div role="tabpanel" id="panel-conclusion" aria-labelledby="tab-conclusion" className="space-y-6">
-                                    <h2 className="text-lg font-bold">Conclusion</h2>
-                                    <div className={`ssa-glow rounded-3xl border p-6 sm:p-8 ${darkMode ? "border-indigo-500/30 bg-gradient-to-br from-indigo-950/60 to-purple-950/40" : "border-indigo-200 bg-indigo-50"}`}>
-                                        <p className="font-serif text-xl italic leading-relaxed sm:text-2xl">“{lesson.conclusion}”</p>
-                                    </div>
-                                    <div>
-                                        <h3 className="mb-3 text-sm font-bold uppercase tracking-wider text-blue-400">Three things to take home</h3>
-                                        <div className="grid gap-3 sm:grid-cols-3">
-                                            {[
-                                                {
-                                                    title: "Return to the root",
-                                                    desc: "Christ is the only way back to God—come to Him with your family.",
-                                                    ref: "John 14:6",
-                                                },
-                                                {
-                                                    title: "Expect God's will",
-                                                    desc: "His coming is about salvation—seek His purpose above everything else.",
-                                                    ref: "John 3:17",
-                                                },
-                                                {
-                                                    title: "Make room for Him",
-                                                    desc: "Don't leave Him in the manger—give Jesus a real place in your heart.",
-                                                    ref: "Luke 2:7",
-                                                },
-                                            ].map((item, i) => (
-                                                <div key={item.title} className={`ssa-lift rounded-2xl border p-4 ${subtle}`}>
-                                                    <span className="mb-2 flex h-7 w-7 items-center justify-center rounded-lg bg-blue-500/20 text-xs font-black text-blue-400">
-                                                        {i + 1}
-                                                    </span>
-                                                    <p className="font-bold">{item.title}</p>
-                                                    {item.ref && (
-                                                        <div className="my-1.5">
-                                                            <VerseChip reference={item.ref} read={stats.verses.includes(item.ref)} onOpen={openVerse} />
-                                                        </div>
-                                                    )}
-                                                    <p className="text-sm opacity-75">{item.desc}</p>
-                                                </div>
-                                            ))}
-  
-                                        </div>
-                                    </div>
-                                </div>
-                            )}
+                           {activeTab === "conclusion" && (
+    <div role="tabpanel" id="panel-conclusion" aria-labelledby="tab-conclusion" className="space-y-6">
+        <h2 className="text-lg font-bold">Conclusion</h2>
+        <div className={`ssa-glow rounded-3xl border p-6 sm:p-8 ${darkMode ? "border-indigo-500/30 bg-gradient-to-br from-indigo-950/60 to-purple-950/40" : "border-indigo-200 bg-indigo-50"}`}>
+            <p className="font-serif text-xl italic leading-relaxed sm:text-2xl">“{lesson.conclusion}”</p>
+            {lesson.conclusionScriptures && lesson.conclusionScriptures.length > 0 && (
+                <div className="mt-5 flex flex-wrap gap-2">
+                    {lesson.conclusionScriptures.map((r) => (
+                        <VerseChip
+                            key={r}
+                            reference={r}
+                            read={stats.verses.includes(r)}
+                            onOpen={openVerse}
+                        />
+                    ))}
+                </div>
+            )}
+        </div>
+        <div>
+            <h3 className="mb-3 text-sm font-bold uppercase tracking-wider text-blue-400">Three things to take home</h3>
+            <div className="grid gap-3 sm:grid-cols-3">
+                {[
+                    {
+                        title: "Find peace in Christ alone",
+                        desc: "The world's values clash with Christ's—true peace comes only when you follow Him fully.",
+                        ref: "John 16:33",
+                    },
+                    {
+                        title: "Love Jesus above all",
+                        desc: "He must be your highest priority—don't compromise your devotion for the world.",
+                        ref: "1 John 2:15",
+                    },
+                    {
+                        title: "Press toward the mark",
+                        desc: "Carry your cross faithfully—every trial strengthens you and great rewards await.",
+                        ref: "Philippians 3:14",
+                    },
+                ].map((item, i) => (
+                    <div key={item.title} className={`ssa-lift rounded-2xl border p-4 ${subtle}`}>
+                        <span className="mb-2 flex h-7 w-7 items-center justify-center rounded-lg bg-blue-500/20 text-xs font-black text-blue-400">
+                            {i + 1}
+                        </span>
+                        <p className="font-bold">{item.title}</p>
+                        {item.ref && (
+                            <div className="my-1.5">
+                                <VerseChip reference={item.ref} read={stats.verses.includes(item.ref)} onOpen={openVerse} />
+                            </div>
+                        )}
+                        <p className="text-sm opacity-75">{item.desc}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </div>
+)}
+
+
 
                             {/* APPLICATION */}
                             {activeTab === "application" && (
